@@ -1,0 +1,92 @@
+
+/* Global Styling */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(
+    135deg,
+    #cffafe 0%,
+    #bae6fd 50%,
+    #e0f2fe 100%
+  );
+}
+
+/* Main Application Layout */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(
+    135deg,
+    #cffafe 0%,
+    #bae6fd 50%,
+    #e0f2fe 100%
+  );
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+}
+
+/* Top Header */
+.top-header {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 20px 30px;
+  box-shadow: 0 3px 12px rgba(30, 64, 175, 0.08);
+  border-bottom: 1px solid #dbeafe;
+}
+
+.top-header h1 {
+  margin: 0;
+  color: #123b65;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.top-header p {
+  color: #52718e;
+  margin: 6px 0 0;
+  font-size: 15px;
+}
+
+/* Page Content */
+.page-content {
+  padding: 25px 30px;
+  min-height: calc(100vh - 100px);
+  background: transparent;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+  .app-container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .sidebar-logo {
+    margin: 10px 0 20px;
+  }
+
+  .top-header {
+    padding: 16px 20px;
+  }
+
+  .top-header h1 {
+    font-size: 23px;
+  }
+
+  .page-content {
+    padding: 15px;
+  }
+}

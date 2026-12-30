@@ -1,0 +1,708 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', Arial, sans-serif;
+  background: #f0f2f6;
+  color: #171923;
+}
+
+.booking-app {
+  min-height: 100vh;
+  display: flex;
+  background: #f0f2f6;
+}
+
+/* SIDEBAR */
+
+.booking-sidebar {
+  width: 72px;
+  min-width: 72px;
+  background: #252a3a;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px 8px;
+  border-radius: 13px;
+  margin: 12px 0 12px 12px;
+}
+
+.booking-logo {
+  width: 46px;
+  height: 46px;
+  background: #665df0;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-size: 29px;
+  margin-bottom: 24px;
+}
+
+.menu-label {
+  font-size: 11px;
+  color: #c5cad5;
+  margin-bottom: 18px;
+}
+
+.booking-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.booking-nav a,
+.booking-sidebar-bottom a {
+  width: 48px;
+  height: 48px;
+  margin: auto;
+  display: grid;
+  place-items: center;
+  color: #d0d4df;
+  font-size: 21px;
+  text-decoration: none;
+  border-radius: 12px;
+}
+
+.booking-nav a:hover,
+.booking-nav a.active {
+  background: #41475a;
+  color: white;
+}
+
+.booking-sidebar-bottom {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* MAIN */
+
+.booking-main {
+  flex: 1;
+  min-width: 0;
+  padding: 0 18px;
+}
+
+/* HEADER */
+
+.booking-header {
+  height: 85px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e6e8ed;
+  margin-bottom: 12px;
+}
+
+.booking-header h1 {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.booking-header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-icon {
+  width: 42px;
+  height: 42px;
+  background: white;
+  border: 1px solid #e5e7ed;
+  border-radius: 10px;
+  font-size: 19px;
+  cursor: pointer;
+}
+
+.header-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 10px;
+}
+
+.user-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #d8e9e5;
+  color: #247d6c;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+
+.header-user strong {
+  font-size: 13px;
+}
+
+.header-user small {
+  display: block;
+  color: #9298a5;
+  font-size: 10px;
+  margin-top: 4px;
+}
+
+/* THREE COLUMN LAYOUT */
+
+.booking-layout {
+  display: grid;
+  grid-template-columns: minmax(290px, 0.95fr) minmax(450px, 1.65fr) minmax(235px, 0.85fr);
+  gap: 15px;
+  align-items: start;
+}
+
+/* COMMON PANELS */
+
+.calendar-panel,
+.doctor-detail-panel {
+  background: white;
+  border: 1px solid #eaecf0;
+  border-radius: 14px;
+  padding: 20px;
+  min-width: 0;
+}
+
+.calendar-panel h2,
+.doctor-detail-panel > h2 {
+  font-size: 19px;
+  font-weight: 600;
+  margin: 5px 0 28px;
+}
+
+/* CALENDAR */
+
+.calendar-month {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.calendar-month h3 {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.calendar-arrows {
+  display: flex;
+  gap: 8px;
+}
+
+.calendar-arrows button {
+  width: 35px;
+  height: 35px;
+  background: white;
+  border: 1px solid #e5e6eb;
+  border-radius: 9px;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.calendar-arrows button:disabled {
+  color: #9ba1ad;
+  cursor: default;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  text-align: center;
+}
+
+.calendar-day-name {
+  font-size: 11px;
+  color: #838995;
+  padding: 9px 0;
+}
+
+.calendar-date {
+  height: 39px;
+  border: none;
+  border-radius: 9px;
+  background: #f7f8fa;
+  font-size: 12px;
+  cursor: pointer;
+  color: #202633;
+}
+
+.calendar-date:hover {
+  background: #e8e8ff;
+}
+
+.calendar-date.sunday {
+  color: #dc6a7a;
+}
+
+.calendar-date.date-selected {
+  background: #665df0;
+  color: white;
+  box-shadow: 0 3px 8px rgba(102, 93, 240, 0.25);
+}
+
+.empty-date {
+  height: 39px;
+}
+
+/* SELECTED DATE */
+
+.selected-date-heading {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 25px 0 15px;
+}
+
+/* TIME SLOTS */
+
+.time-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 9px;
+}
+
+.time-slot {
+  height: 43px;
+  border: 1px solid #e0e2e8;
+  background: white;
+  border-radius: 11px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.time-slot:hover,
+.time-slot.time-selected {
+  background: #665df0;
+  color: white;
+  border-color: #665df0;
+}
+
+/* PATIENT CONCERNS */
+
+.patient-concerns {
+  margin-top: 25px;
+}
+
+.patient-concerns label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.patient-concerns textarea {
+  width: 100%;
+  height: 130px;
+  resize: vertical;
+  padding: 12px;
+  border: 2px solid #665df0;
+  border-radius: 12px;
+  outline: none;
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* BOOKING BUTTON */
+
+.confirm-booking,
+.detail-book-button {
+  width: 100%;
+  height: 43px;
+  border: none;
+  border-radius: 9px;
+  background: #665df0;
+  color: white;
+  font-weight: 600;
+  font-size: 12px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.confirm-booking:hover,
+.detail-book-button:hover {
+  background: #5048d2;
+}
+
+.booking-message {
+  color: #368a70;
+  background: #eaf8f1;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* DOCTOR LIST */
+
+.doctor-list-section {
+  min-width: 0;
+}
+
+.doctor-list-heading {
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.doctor-list-heading h2 {
+  font-size: 20px;
+  margin: 0 auto 0 0;
+}
+
+.doctor-search {
+  height: 39px;
+  min-width: 130px;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  border: 1px solid #dedfe5;
+  background: white;
+  border-radius: 9px;
+  padding: 0 10px;
+}
+
+.doctor-search input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  font-size: 11px;
+  font-family: inherit;
+}
+
+.doctor-search span {
+  font-size: 22px;
+  color: #9298a4;
+}
+
+.doctor-filter {
+  height: 39px;
+  border: 1px solid #dedfe5;
+  border-radius: 9px;
+  padding: 0 9px;
+  background: white;
+  font-size: 11px;
+  max-width: 125px;
+  outline: none;
+}
+
+/* DOCTOR CARDS */
+
+.doctor-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.doctor-card {
+  background: white;
+  border: 1px solid #eceef2;
+  border-radius: 15px;
+  padding: 12px;
+  min-width: 0;
+  box-shadow: 0 3px 10px rgba(30, 40, 60, 0.025);
+}
+
+.doctor-card-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 112px;
+}
+
+.doctor-photo {
+  width: 90px;
+  height: 105px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 12px;
+  background: #edf1f7;
+  flex-shrink: 0;
+}
+
+.doctor-description {
+  min-width: 0;
+}
+
+.doctor-description h3 {
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 0 0 12px;
+  font-weight: 600;
+}
+
+.doctor-description p {
+  font-size: 11px;
+  margin: 9px 0;
+  color: #535a67;
+}
+
+/* DOCTOR BUTTONS */
+
+.doctor-card-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr 36px;
+  gap: 7px;
+  margin-top: 12px;
+}
+
+.doctor-card-buttons button {
+  height: 38px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.book-now {
+  background: #665df0;
+  border: 1px solid #665df0;
+  color: white;
+}
+
+.book-now:hover {
+  background: #5149d1;
+}
+
+.doctor-detail-button,
+.message-doctor {
+  background: white;
+  border: 1px solid #dedfe5;
+  color: #242936;
+}
+
+.message-doctor {
+  font-size: 17px !important;
+}
+
+.no-doctors {
+  grid-column: 1 / -1;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  color: #858c9a;
+  text-align: center;
+}
+
+/* DOCTOR DETAIL PANEL */
+
+.doctor-detail-panel {
+  position: sticky;
+  top: 15px;
+}
+
+.doctor-detail-panel > h2 {
+  margin-bottom: 18px;
+}
+
+.detail-doctor-photo {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 12px;
+  background: #edf1f7;
+}
+
+.detail-doctor-name {
+  font-size: 19px !important;
+  margin: 20px 0 13px !important;
+}
+
+.detail-doctor-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 11px;
+  color: #555d70;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eceef2;
+}
+
+.doctor-detail-section {
+  margin-top: 18px;
+}
+
+.doctor-detail-section h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.doctor-detail-section p {
+  font-size: 12px;
+  color: #707784;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.doctor-detail-section ul {
+  padding-left: 18px;
+  color: #707784;
+  font-size: 12px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* REVIEW */
+
+.doctor-review {
+  background: #f8f9fc;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.review-stars {
+  color: #f0a51b;
+  letter-spacing: 2px;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.doctor-review p {
+  font-size: 11px;
+}
+
+.doctor-review small {
+  display: block;
+  margin-top: 8px;
+  color: #999fac;
+  font-size: 9px;
+}
+
+/* BOOKING HISTORY */
+
+.my-bookings {
+  background: white;
+  border-radius: 13px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.my-bookings h2 {
+  font-size: 17px;
+  margin-top: 0;
+}
+
+.my-booking-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  border-top: 1px solid #eceef2;
+  padding: 14px 0;
+  font-size: 11px;
+}
+
+.request-status {
+  color: #269b75;
+}
+
+.booking-footer {
+  text-align: center;
+  padding: 22px;
+  color: #969daa;
+  font-size: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1250px) {
+  .booking-layout {
+    grid-template-columns: minmax(260px, 0.9fr) minmax(400px, 1.5fr);
+  }
+
+  .doctor-detail-panel {
+    position: static;
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 180px 1fr 1fr;
+    gap: 15px;
+    align-items: start;
+  }
+
+  .doctor-detail-panel > h2 {
+    grid-column: 1 / -1;
+  }
+
+  .detail-doctor-photo {
+    grid-row: span 3;
+  }
+}
+
+@media (max-width: 850px) {
+  .booking-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .doctor-detail-panel {
+    display: block;
+  }
+
+  .detail-doctor-photo {
+    height: 230px;
+  }
+
+  .booking-sidebar {
+    width: 55px;
+    min-width: 55px;
+  }
+
+  .booking-main {
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 560px) {
+  .booking-sidebar {
+    display: none;
+  }
+
+  .booking-header h1 {
+    font-size: 19px;
+  }
+
+  .header-user {
+    display: none;
+  }
+
+  .doctor-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .doctor-list-heading {
+    align-items: stretch;
+  }
+
+  .doctor-list-heading h2 {
+    width: 100%;
+  }
+
+  .doctor-search {
+    flex-basis: 100%;
+  }
+
+  .doctor-filter {
+    max-width: none;
+    width: 100%;
+  }
+
+  .calendar-panel,
+  .doctor-detail-panel {
+    padding: 15px;
+  }
+}

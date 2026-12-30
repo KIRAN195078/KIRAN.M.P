@@ -1,0 +1,71 @@
+
+.doctors-page {
+  padding: 25px;
+  background: #f4f7fb;
+  min-height: 100vh;
+}
+
+.doctors-page h1 {
+  color: #1761bd;
+  margin-bottom: 25px;
+}
+
+.doctors-page h2 {
+  color: #174c85;
+  margin: 20px 0;
+}
+
+.doctors-page form {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.doctors-page label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.doctors-page input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.doctors-page button {
+  background: #176bc1;
+  color: white;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.doctors-page table {
+  width: 100%;
+  background: white;
+  border-collapse: collapse;
+}
+.doctors-page {
+  background-image: url("/doctor-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+.doctors-page th,
+.doctors-page td {
+  padding: 16px;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+.doctors-page th {
+  background: #dbeafe;
+  color: #174c85;
+}

@@ -1,0 +1,166 @@
+
+.patients-page {
+  width: 100%;
+  padding: 10px;
+  color: #17345d;
+}
+
+.patients-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.patients-header h1 {
+  font-size: 30px;
+  color: #1761bd;
+  margin-bottom: 8px;
+}
+
+.patients-header p {
+  color: #718096;
+  font-size: 15px;
+}
+
+.patient-icon {
+  font-size: 42px;
+}
+
+.patient-form-card,
+.patient-table-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+.patient-form-card h2,
+.patient-table-card h2 {
+  color: #174c85;
+  font-size: 21px;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e5edf7;
+}
+
+.patient-form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.patient-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.patient-field label {
+  font-size: 15px;
+  font-weight: bold;
+  color: #344b68;
+}
+
+.patient-field input,
+.patient-field select,
+.patient-field textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd8e8;
+  border-radius: 7px;
+  font-size: 14px;
+  outline: none;
+  background: #fbfdff;
+}
+
+.patient-field input:focus,
+.patient-field select:focus,
+.patient-field textarea:focus {
+  border-color: #2475d0;
+  box-shadow: 0 0 0 3px rgba(36,117,208,0.1);
+}
+
+.patient-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.patient-field textarea {
+  resize: vertical;
+}
+
+.patient-submit {
+  margin-top: 25px;
+  padding: 14px 25px;
+  background: #176bc1;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.patient-submit:hover {
+  background: #104d91;
+}
+
+.patient-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.patient-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  min-width: 650px;
+}
+
+.patient-table th {
+  background: #e8f2ff;
+  color: #174c85;
+  padding: 18px 16px;
+  text-align: left;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.patient-table td {
+  padding: 18px 16px;
+  border-bottom: 1px solid #e5edf5;
+  font-size: 14px;
+}
+
+.patient-table tbody tr:hover {
+  background: #f5f9ff;
+}
+
+.no-patients {
+  text-align: center !important;
+  color: #8995a5;
+  padding: 30px !important;
+}
+
+@media (max-width: 900px) {
+  .patient-form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .patient-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .patient-field.full-width {
+    grid-column: auto;
+  }
+
+  .patient-form-card,
+  .patient-table-card {
+    padding: 15px;
+  }
+}
+
